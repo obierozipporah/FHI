@@ -1,0 +1,5 @@
+ai_model:
+  type: gemini
+  version: pro
+  api_key: "AIzaSyCLcYXy0TDLEEE9oA4JhRdz3sucydxCUwg"
+  default_temperature: 0.7
